@@ -1,0 +1,217 @@
+fecha_hora_id,fecha_hora,temperatura_c,lluvia_mm,nieve_cm,viento_kmh,intensidad_lluvia,orden_intensidad_lluvia,intensidad_nieve,categoria_temperatura,orden_categoria_temperatura,fuerza_viento
+2026111400,2026-11-14 00:00:00,10.4,0.1,0.0,15.3,Débil,2,Sin nieve,Normal,2,Brisa débil
+2026111401,2026-11-14 01:00:00,10.9,0.1,0.0,14.0,Débil,2,Sin nieve,Normal,2,Brisa débil
+2026111402,2026-11-14 02:00:00,10.8,0.1,0.0,15.8,Débil,2,Sin nieve,Normal,2,Brisa débil
+2026111403,2026-11-14 03:00:00,10.4,0.7,0.0,14.7,Débil,2,Sin nieve,Normal,2,Brisa débil
+2026111404,2026-11-14 04:00:00,10.6,0.6,0.0,14.0,Débil,2,Sin nieve,Normal,2,Brisa débil
+2026111405,2026-11-14 05:00:00,10.2,0.5,0.0,11.0,Débil,2,Sin nieve,Normal,2,Brisa ligera
+2026111406,2026-11-14 06:00:00,9.9,0.1,0.0,13.0,Débil,2,Sin nieve,Frío,1,Brisa débil
+2026111407,2026-11-14 07:00:00,10.1,0.2,0.0,12.9,Débil,2,Sin nieve,Normal,2,Brisa débil
+2026111408,2026-11-14 08:00:00,10.2,0.4,0.0,11.4,Débil,2,Sin nieve,Normal,2,Brisa ligera
+2026111409,2026-11-14 09:00:00,10.1,0.2,0.0,13.8,Débil,2,Sin nieve,Normal,2,Brisa débil
+2026111410,2026-11-14 10:00:00,11.0,0.2,0.0,15.1,Débil,2,Sin nieve,Normal,2,Brisa débil
+2026111411,2026-11-14 11:00:00,12.3,0.0,0.0,16.8,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111412,2026-11-14 12:00:00,13.3,0.1,0.0,18.9,Débil,2,Sin nieve,Normal,2,Brisa débil
+2026111413,2026-11-14 13:00:00,13.7,0.4,0.0,18.5,Débil,2,Sin nieve,Normal,2,Brisa débil
+2026111414,2026-11-14 14:00:00,12.3,0.7,0.0,17.5,Débil,2,Sin nieve,Normal,2,Brisa débil
+2026111415,2026-11-14 15:00:00,14.0,0.1,0.0,19.4,Débil,2,Sin nieve,Normal,2,Brisa débil
+2026111416,2026-11-14 16:00:00,14.0,0.1,0.0,19.2,Débil,2,Sin nieve,Normal,2,Brisa débil
+2026111417,2026-11-14 17:00:00,13.7,0.0,0.0,15.5,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111418,2026-11-14 18:00:00,12.3,0.0,0.0,14.8,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111419,2026-11-14 19:00:00,11.3,0.0,0.0,15.6,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111420,2026-11-14 20:00:00,10.9,0.0,0.0,17.0,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111421,2026-11-14 21:00:00,10.2,0.0,0.0,15.0,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111422,2026-11-14 22:00:00,9.3,0.0,0.0,13.8,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026111423,2026-11-14 23:00:00,8.7,0.0,0.0,12.2,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026111500,2026-11-15 00:00:00,8.1,0.0,0.0,13.2,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026111501,2026-11-15 01:00:00,8.9,0.0,0.0,13.3,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026111502,2026-11-15 02:00:00,9.5,0.0,0.0,12.9,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026111503,2026-11-15 03:00:00,9.8,0.0,0.0,13.7,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026111504,2026-11-15 04:00:00,9.2,0.0,0.0,13.6,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026111505,2026-11-15 05:00:00,8.7,0.0,0.0,15.0,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026111506,2026-11-15 06:00:00,9.2,0.0,0.0,15.2,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026111507,2026-11-15 07:00:00,9.4,0.0,0.0,15.4,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026111508,2026-11-15 08:00:00,9.5,0.0,0.0,16.1,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026111509,2026-11-15 09:00:00,10.1,0.0,0.0,18.1,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111510,2026-11-15 10:00:00,10.8,0.0,0.0,14.7,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111511,2026-11-15 11:00:00,12.0,0.0,0.0,19.4,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111512,2026-11-15 12:00:00,13.0,0.0,0.0,24.0,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111513,2026-11-15 13:00:00,12.5,0.0,0.0,21.4,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111514,2026-11-15 14:00:00,13.8,0.0,0.0,24.6,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111515,2026-11-15 15:00:00,14.0,0.1,0.0,19.7,Débil,2,Sin nieve,Normal,2,Brisa débil
+2026111516,2026-11-15 16:00:00,13.3,0.2,0.0,18.2,Débil,2,Sin nieve,Normal,2,Brisa débil
+2026111517,2026-11-15 17:00:00,13.2,0.1,0.0,18.7,Débil,2,Sin nieve,Normal,2,Brisa débil
+2026111518,2026-11-15 18:00:00,12.6,0.1,0.0,19.3,Débil,2,Sin nieve,Normal,2,Brisa débil
+2026111519,2026-11-15 19:00:00,11.9,0.0,0.0,19.2,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111520,2026-11-15 20:00:00,11.4,0.0,0.0,17.7,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111521,2026-11-15 21:00:00,11.3,0.0,0.0,17.0,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111522,2026-11-15 22:00:00,11.4,0.0,0.0,15.2,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111523,2026-11-15 23:00:00,10.2,0.0,0.0,14.4,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111600,2026-11-16 00:00:00,9.9,0.0,0.0,14.3,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026111601,2026-11-16 01:00:00,10.8,0.0,0.0,15.2,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111602,2026-11-16 02:00:00,10.6,0.0,0.0,14.6,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111603,2026-11-16 03:00:00,10.6,0.0,0.0,14.4,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111604,2026-11-16 04:00:00,10.9,0.0,0.0,15.1,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111605,2026-11-16 05:00:00,10.9,0.0,0.0,15.8,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111606,2026-11-16 06:00:00,11.0,0.0,0.0,16.4,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111607,2026-11-16 07:00:00,11.2,0.0,0.0,16.1,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111608,2026-11-16 08:00:00,11.3,0.0,0.0,13.8,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111609,2026-11-16 09:00:00,11.5,0.0,0.0,14.0,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111610,2026-11-16 10:00:00,12.4,0.0,0.0,16.4,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111611,2026-11-16 11:00:00,13.2,0.0,0.0,21.0,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111612,2026-11-16 12:00:00,13.7,0.1,0.0,24.0,Débil,2,Sin nieve,Normal,2,Brisa moderada
+2026111613,2026-11-16 13:00:00,14.2,0.1,0.0,23.2,Débil,2,Sin nieve,Normal,2,Brisa moderada
+2026111614,2026-11-16 14:00:00,14.8,0.0,0.0,25.3,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111615,2026-11-16 15:00:00,15.0,0.0,0.0,23.6,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111616,2026-11-16 16:00:00,15.2,0.0,0.0,24.9,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111617,2026-11-16 17:00:00,14.9,0.0,0.0,20.1,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111618,2026-11-16 18:00:00,14.0,0.0,0.0,19.6,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111619,2026-11-16 19:00:00,13.4,0.0,0.0,19.0,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111620,2026-11-16 20:00:00,12.9,0.0,0.0,20.1,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111621,2026-11-16 21:00:00,12.1,0.0,0.0,20.2,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111622,2026-11-16 22:00:00,12.5,0.0,0.0,21.2,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111623,2026-11-16 23:00:00,12.3,0.0,0.0,21.8,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111700,2026-11-17 00:00:00,12.2,0.0,0.0,22.8,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111701,2026-11-17 01:00:00,13.2,0.0,0.0,23.4,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111702,2026-11-17 02:00:00,13.4,0.0,0.0,23.9,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111703,2026-11-17 03:00:00,13.4,0.0,0.0,23.6,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111704,2026-11-17 04:00:00,13.6,0.0,0.0,24.4,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111705,2026-11-17 05:00:00,13.8,0.0,0.0,25.9,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111706,2026-11-17 06:00:00,13.9,0.0,0.0,24.0,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111707,2026-11-17 07:00:00,14.0,0.0,0.0,21.5,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111708,2026-11-17 08:00:00,14.2,0.0,0.0,21.3,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111709,2026-11-17 09:00:00,14.3,0.1,0.0,21.8,Débil,2,Sin nieve,Normal,2,Brisa moderada
+2026111710,2026-11-17 10:00:00,13.6,0.9,0.0,20.7,Débil,2,Sin nieve,Normal,2,Brisa moderada
+2026111711,2026-11-17 11:00:00,14.5,0.1,0.0,26.0,Débil,2,Sin nieve,Normal,2,Brisa moderada
+2026111712,2026-11-17 12:00:00,16.3,0.0,0.0,28.2,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111713,2026-11-17 13:00:00,17.3,0.0,0.0,31.8,Sin lluvia,1,Sin nieve,Normal,2,Brisa fresca
+2026111714,2026-11-17 14:00:00,17.1,0.0,0.0,30.6,Sin lluvia,1,Sin nieve,Normal,2,Brisa fresca
+2026111715,2026-11-17 15:00:00,16.2,0.0,0.0,27.6,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111716,2026-11-17 16:00:00,14.9,1.6,0.0,26.9,Débil,2,Sin nieve,Normal,2,Brisa moderada
+2026111717,2026-11-17 17:00:00,15.7,0.4,0.0,24.5,Débil,2,Sin nieve,Normal,2,Brisa moderada
+2026111718,2026-11-17 18:00:00,15.2,0.0,0.0,23.9,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111719,2026-11-17 19:00:00,14.6,0.0,0.0,22.2,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111720,2026-11-17 20:00:00,14.2,0.0,0.0,23.9,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111721,2026-11-17 21:00:00,13.7,0.0,0.0,23.6,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111722,2026-11-17 22:00:00,13.1,0.0,0.0,20.7,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111723,2026-11-17 23:00:00,13.0,0.0,0.0,21.3,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111800,2026-11-18 00:00:00,13.1,0.0,0.0,23.7,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111801,2026-11-18 01:00:00,13.5,0.1,0.0,22.1,Débil,2,Sin nieve,Normal,2,Brisa moderada
+2026111802,2026-11-18 02:00:00,13.5,0.3,0.0,23.0,Débil,2,Sin nieve,Normal,2,Brisa moderada
+2026111803,2026-11-18 03:00:00,13.5,0.4,0.0,24.9,Débil,2,Sin nieve,Normal,2,Brisa moderada
+2026111804,2026-11-18 04:00:00,13.6,0.3,0.0,26.3,Débil,2,Sin nieve,Normal,2,Brisa moderada
+2026111805,2026-11-18 05:00:00,13.7,0.2,0.0,24.2,Débil,2,Sin nieve,Normal,2,Brisa moderada
+2026111806,2026-11-18 06:00:00,13.7,0.5,0.0,25.2,Débil,2,Sin nieve,Normal,2,Brisa moderada
+2026111807,2026-11-18 07:00:00,13.3,0.3,0.0,24.4,Débil,2,Sin nieve,Normal,2,Brisa moderada
+2026111808,2026-11-18 08:00:00,13.4,0.7,0.0,19.0,Débil,2,Sin nieve,Normal,2,Brisa débil
+2026111809,2026-11-18 09:00:00,13.5,0.1,0.0,20.1,Débil,2,Sin nieve,Normal,2,Brisa moderada
+2026111810,2026-11-18 10:00:00,14.4,0.0,0.0,19.7,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111811,2026-11-18 11:00:00,15.4,0.0,0.0,23.8,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111812,2026-11-18 12:00:00,16.2,0.0,0.0,24.6,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111813,2026-11-18 13:00:00,16.2,0.0,0.0,23.4,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111814,2026-11-18 14:00:00,16.5,0.0,0.0,25.5,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111815,2026-11-18 15:00:00,15.7,0.0,0.0,20.5,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111816,2026-11-18 16:00:00,15.9,0.0,0.0,20.0,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111817,2026-11-18 17:00:00,15.4,0.0,0.0,20.6,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111818,2026-11-18 18:00:00,13.3,0.2,0.0,22.2,Débil,2,Sin nieve,Normal,2,Brisa moderada
+2026111819,2026-11-18 19:00:00,14.5,0.1,0.0,23.5,Débil,2,Sin nieve,Normal,2,Brisa moderada
+2026111820,2026-11-18 20:00:00,15.2,0.1,0.0,25.7,Débil,2,Sin nieve,Normal,2,Brisa moderada
+2026111821,2026-11-18 21:00:00,14.7,0.0,0.0,27.7,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111822,2026-11-18 22:00:00,14.0,0.2,0.0,27.9,Débil,2,Sin nieve,Normal,2,Brisa moderada
+2026111823,2026-11-18 23:00:00,13.2,0.0,0.0,24.5,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111900,2026-11-19 00:00:00,12.7,0.0,0.0,26.7,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111901,2026-11-19 01:00:00,11.6,0.1,0.0,24.2,Débil,2,Sin nieve,Normal,2,Brisa moderada
+2026111902,2026-11-19 02:00:00,10.8,0.0,0.0,23.6,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111903,2026-11-19 03:00:00,9.7,0.0,0.0,22.3,Sin lluvia,1,Sin nieve,Frío,1,Brisa moderada
+2026111904,2026-11-19 04:00:00,8.7,0.0,0.0,19.5,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026111905,2026-11-19 05:00:00,8.1,0.0,0.0,19.6,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026111906,2026-11-19 06:00:00,7.7,0.0,0.0,20.9,Sin lluvia,1,Sin nieve,Frío,1,Brisa moderada
+2026111907,2026-11-19 07:00:00,7.1,0.0,0.0,19.0,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026111908,2026-11-19 08:00:00,7.5,0.0,0.0,18.5,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026111909,2026-11-19 09:00:00,8.0,0.0,0.0,19.5,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026111910,2026-11-19 10:00:00,9.0,0.0,0.0,24.1,Sin lluvia,1,Sin nieve,Frío,1,Brisa moderada
+2026111911,2026-11-19 11:00:00,9.9,0.1,0.0,24.2,Débil,2,Sin nieve,Frío,1,Brisa moderada
+2026111912,2026-11-19 12:00:00,10.8,0.0,0.0,25.5,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111913,2026-11-19 13:00:00,11.2,0.0,0.0,27.5,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111914,2026-11-19 14:00:00,11.5,0.0,0.0,29.2,Sin lluvia,1,Sin nieve,Normal,2,Brisa fresca
+2026111915,2026-11-19 15:00:00,11.3,0.0,0.0,25.5,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111916,2026-11-19 16:00:00,11.5,0.0,0.0,25.7,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111917,2026-11-19 17:00:00,11.3,0.0,0.0,20.2,Sin lluvia,1,Sin nieve,Normal,2,Brisa moderada
+2026111918,2026-11-19 18:00:00,10.6,0.0,0.0,18.1,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111919,2026-11-19 19:00:00,10.1,0.0,0.0,19.2,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111920,2026-11-19 20:00:00,10.3,0.0,0.0,19.8,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026111921,2026-11-19 21:00:00,9.6,0.0,0.0,19.5,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026111922,2026-11-19 22:00:00,9.5,0.1,0.0,18.9,Débil,2,Sin nieve,Frío,1,Brisa débil
+2026111923,2026-11-19 23:00:00,9.7,0.0,0.0,20.4,Sin lluvia,1,Sin nieve,Frío,1,Brisa moderada
+2026112000,2026-11-20 00:00:00,9.5,0.0,0.0,19.0,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026112001,2026-11-20 01:00:00,9.1,0.0,0.0,16.5,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026112002,2026-11-20 02:00:00,9.3,0.1,0.0,19.3,Débil,2,Sin nieve,Frío,1,Brisa débil
+2026112003,2026-11-20 03:00:00,9.2,0.0,0.0,18.1,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026112004,2026-11-20 04:00:00,9.3,0.0,0.0,17.0,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026112005,2026-11-20 05:00:00,9.2,0.0,0.0,15.5,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026112006,2026-11-20 06:00:00,9.4,0.0,0.0,14.8,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026112007,2026-11-20 07:00:00,9.3,0.0,0.0,13.8,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026112008,2026-11-20 08:00:00,8.7,0.0,0.0,12.2,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026112009,2026-11-20 09:00:00,8.9,0.0,0.0,10.6,Sin lluvia,1,Sin nieve,Frío,1,Brisa ligera
+2026112010,2026-11-20 10:00:00,10.0,0.0,0.0,11.8,Sin lluvia,1,Sin nieve,Normal,2,Brisa ligera
+2026112011,2026-11-20 11:00:00,11.0,0.0,0.0,15.5,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026112012,2026-11-20 12:00:00,12.1,0.1,0.0,15.2,Débil,2,Sin nieve,Normal,2,Brisa débil
+2026112013,2026-11-20 13:00:00,12.5,0.0,0.0,13.0,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026112014,2026-11-20 14:00:00,13.0,0.1,0.0,12.2,Débil,2,Sin nieve,Normal,2,Brisa débil
+2026112015,2026-11-20 15:00:00,13.1,0.0,0.0,12.4,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026112016,2026-11-20 16:00:00,13.0,0.0,0.0,11.6,Sin lluvia,1,Sin nieve,Normal,2,Brisa ligera
+2026112017,2026-11-20 17:00:00,12.4,0.0,0.0,8.6,Sin lluvia,1,Sin nieve,Normal,2,Brisa ligera
+2026112018,2026-11-20 18:00:00,10.7,0.0,0.0,6.4,Sin lluvia,1,Sin nieve,Normal,2,Brisa ligera
+2026112019,2026-11-20 19:00:00,10.0,0.0,0.0,7.1,Sin lluvia,1,Sin nieve,Normal,2,Brisa ligera
+2026112020,2026-11-20 20:00:00,10.0,0.0,0.0,5.6,Sin lluvia,1,Sin nieve,Normal,2,Aire ligero
+2026112021,2026-11-20 21:00:00,9.8,0.1,0.0,5.2,Débil,2,Sin nieve,Frío,1,Aire ligero
+2026112022,2026-11-20 22:00:00,9.8,0.4,0.0,3.5,Débil,2,Sin nieve,Frío,1,Aire ligero
+2026112023,2026-11-20 23:00:00,9.8,0.4,0.0,5.1,Débil,2,Sin nieve,Frío,1,Aire ligero
+2026112100,2026-11-21 00:00:00,9.8,1.1,0.0,8.1,Débil,2,Sin nieve,Frío,1,Brisa ligera
+2026112101,2026-11-21 01:00:00,9.9,0.8,0.0,7.3,Débil,2,Sin nieve,Frío,1,Brisa ligera
+2026112102,2026-11-21 02:00:00,9.7,0.3,0.0,8.2,Débil,2,Sin nieve,Frío,1,Brisa ligera
+2026112103,2026-11-21 03:00:00,9.6,0.2,0.0,6.8,Débil,2,Sin nieve,Frío,1,Brisa ligera
+2026112104,2026-11-21 04:00:00,9.7,0.0,0.0,7.7,Sin lluvia,1,Sin nieve,Frío,1,Brisa ligera
+2026112105,2026-11-21 05:00:00,9.8,0.2,0.0,10.4,Débil,2,Sin nieve,Frío,1,Brisa ligera
+2026112106,2026-11-21 06:00:00,9.9,0.1,0.0,10.6,Débil,2,Sin nieve,Frío,1,Brisa ligera
+2026112107,2026-11-21 07:00:00,9.6,0.2,0.0,8.5,Débil,2,Sin nieve,Frío,1,Brisa ligera
+2026112108,2026-11-21 08:00:00,9.9,0.0,0.0,9.1,Sin lluvia,1,Sin nieve,Frío,1,Brisa ligera
+2026112109,2026-11-21 09:00:00,10.3,0.0,0.0,9.7,Sin lluvia,1,Sin nieve,Normal,2,Brisa ligera
+2026112110,2026-11-21 10:00:00,10.3,0.4,0.0,11.4,Débil,2,Sin nieve,Normal,2,Brisa ligera
+2026112111,2026-11-21 11:00:00,10.4,1.7,0.0,11.2,Débil,2,Sin nieve,Normal,2,Brisa ligera
+2026112112,2026-11-21 12:00:00,11.1,1.9,0.0,6.8,Débil,2,Sin nieve,Normal,2,Brisa ligera
+2026112113,2026-11-21 13:00:00,12.1,2.2,0.0,11.5,Débil,2,Sin nieve,Normal,2,Brisa ligera
+2026112114,2026-11-21 14:00:00,12.3,3.4,0.0,11.2,Moderada,3,Sin nieve,Normal,2,Brisa ligera
+2026112115,2026-11-21 15:00:00,11.9,4.9,0.0,11.3,Moderada,3,Sin nieve,Normal,2,Brisa ligera
+2026112116,2026-11-21 16:00:00,11.8,3.0,0.0,11.6,Moderada,3,Sin nieve,Normal,2,Brisa ligera
+2026112117,2026-11-21 17:00:00,11.7,2.6,0.0,12.9,Moderada,3,Sin nieve,Normal,2,Brisa débil
+2026112118,2026-11-21 18:00:00,11.4,0.8,0.0,14.3,Débil,2,Sin nieve,Normal,2,Brisa débil
+2026112119,2026-11-21 19:00:00,11.3,0.8,0.0,16.2,Débil,2,Sin nieve,Normal,2,Brisa débil
+2026112120,2026-11-21 20:00:00,10.9,1.1,0.0,16.3,Débil,2,Sin nieve,Normal,2,Brisa débil
+2026112121,2026-11-21 21:00:00,11.1,1.6,0.0,19.7,Débil,2,Sin nieve,Normal,2,Brisa débil
+2026112122,2026-11-21 22:00:00,11.3,0.7,0.0,23.3,Débil,2,Sin nieve,Normal,2,Brisa moderada
+2026112123,2026-11-21 23:00:00,10.9,0.4,0.0,24.1,Débil,2,Sin nieve,Normal,2,Brisa moderada
+2026112200,2026-11-22 00:00:00,11.1,0.2,0.0,26.6,Débil,2,Sin nieve,Normal,2,Brisa moderada
+2026112201,2026-11-22 01:00:00,10.2,0.1,0.0,27.6,Débil,2,Sin nieve,Normal,2,Brisa moderada
+2026112202,2026-11-22 02:00:00,8.9,0.0,0.0,24.8,Sin lluvia,1,Sin nieve,Frío,1,Brisa moderada
+2026112203,2026-11-22 03:00:00,8.4,0.0,0.0,23.8,Sin lluvia,1,Sin nieve,Frío,1,Brisa moderada
+2026112204,2026-11-22 04:00:00,7.8,0.0,0.0,22.2,Sin lluvia,1,Sin nieve,Frío,1,Brisa moderada
+2026112205,2026-11-22 05:00:00,7.3,0.0,0.0,20.2,Sin lluvia,1,Sin nieve,Frío,1,Brisa moderada
+2026112206,2026-11-22 06:00:00,6.8,0.0,0.0,17.3,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026112207,2026-11-22 07:00:00,6.1,0.0,0.0,15.5,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026112208,2026-11-22 08:00:00,5.9,0.0,0.0,15.0,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026112209,2026-11-22 09:00:00,6.2,0.0,0.0,15.4,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026112210,2026-11-22 10:00:00,7.2,0.0,0.0,18.5,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026112211,2026-11-22 11:00:00,8.4,0.0,0.0,19.8,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026112212,2026-11-22 12:00:00,9.6,0.0,0.0,19.6,Sin lluvia,1,Sin nieve,Frío,1,Brisa débil
+2026112213,2026-11-22 13:00:00,11.0,0.0,0.0,18.0,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026112214,2026-11-22 14:00:00,11.2,0.0,0.0,17.6,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026112215,2026-11-22 15:00:00,11.1,0.0,0.0,18.2,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026112216,2026-11-22 16:00:00,11.0,0.0,0.0,16.7,Sin lluvia,1,Sin nieve,Normal,2,Brisa débil
+2026112217,2026-11-22 17:00:00,10.6,0.0,0.0,10.3,Sin lluvia,1,Sin nieve,Normal,2,Brisa ligera
+2026112218,2026-11-22 18:00:00,8.7,0.0,0.0,9.1,Sin lluvia,1,Sin nieve,Frío,1,Brisa ligera
+2026112219,2026-11-22 19:00:00,7.9,0.0,0.0,11.6,Sin lluvia,1,Sin nieve,Frío,1,Brisa ligera
+2026112220,2026-11-22 20:00:00,7.5,0.0,0.0,10.1,Sin lluvia,1,Sin nieve,Frío,1,Brisa ligera
+2026112221,2026-11-22 21:00:00,6.3,0.0,0.0,7.2,Sin lluvia,1,Sin nieve,Frío,1,Brisa ligera
+2026112222,2026-11-22 22:00:00,5.1,0.0,0.0,4.8,Sin lluvia,1,Sin nieve,Frío,1,Aire ligero
+2026112223,2026-11-22 23:00:00,4.6,0.0,0.0,4.5,Sin lluvia,1,Sin nieve,Frío,1,Aire ligero

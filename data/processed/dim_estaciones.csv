@@ -1,0 +1,105 @@
+estacion_id,nombre_estacion,latitud,longitud,direccion,codigo_postal,capacidad,grupo_id,zona_geografica,tramo_capacidad,tramo_capacidad_orden
+2,Fuente Dorada,41.65229,-4.72663,Plaza de Fuente Dorada,47002,27,1,Centro,25+,5
+3,Plaza Madrid,41.64782,-4.7257204,Plaza de Madrid,47004,25,1,Centro,25+,5
+4,Estación de Tren,41.643311,-4.726401,Calle Recondo,47007,27,1,Centro,25+,5
+5,Plaza Circular,41.64675,-4.71676,Plaza Circular,47004,27,1,Centro,25+,5
+6,Plaza Trinidad,41.657097,-4.7301516,Calle San Quirce,47003,27,1,Centro,25+,5
+7,Plaza Santa Cruz,41.6508644,-4.720593,Plaza Santa Cruz,47002,15,1,Centro,13–16,2
+8,Plaza Poniente,41.6528,-4.73154,Plaza del Poniente,47003,47,1,Centro,25+,5
+9,Paseo Filipinos,41.645182,-4.733784,Paseo Zorrilla 36,,27,1,Centro,25+,5
+10,Plaza Zorrilla,41.648,-4.72903,Acera de Recoletos1,47004,27,1,Centro,25+,5
+11,Cadenas de San Gregorio,41.657894,-4.7220414,Calle Gondomar20,,15,1,Centro,13–16,2
+12,Facultad Medicina,41.6545919,-4.7164646,Av. Ramon y Cajal4,47005,23,1,Centro,21–24,4
+13,Teatro Cervantes,41.649218,-4.72289,Calle de Simón Aranda6,,27,1,Centro,25+,5
+14,Casa del Estudiante - Clínico,41.6571454,-4.7178985,Calle Real de Burgos6,47011,23,1,Centro,21–24,4
+15,Plaza de San Miguel,41.6552,-4.72752,Calle de la Concepción 3,47003,19,1,Centro,17–20,3
+16,Plaza de la Libertad,41.653071,-4.7246185,Plaza de la Libertad,47002,27,1,Centro,25+,5
+17,Plaza Caño Argales,41.6466578,-4.7228175,Calle de Panaderos36,47004,27,1,Centro,25+,5
+18,Plaza de San Juan,41.65071,-4.71746,Calle Bautismo 3,47005,23,1,Centro,21–24,4
+19,Duque de la Victoria,41.6502313,-4.7263028,Calle del Duque de la Victoria17,47001,19,1,Centro,17–20,3
+20,Angustias,41.65561,-4.72373,Calle de la Angustias15,47003,15,1,Centro,13–16,2
+21,María de Molina,41.649817,-4.730482,"Calle María de Molina, 5",47001,23,1,Centro,21–24,4
+22,Fuente El Sol,41.66545,-4.734976,Calle Fuente El Sol45,47009,15,2,Norte y noroeste,13–16,2
+23,Calle del Abedul,41.66952,-4.7305,CALLE ABEDUL 9,47009,15,2,Norte y noroeste,13–16,2
+24,Calle Júpiter,41.66221,-4.73668,Calle Jupiter8,47009,15,2,Norte y noroeste,13–16,2
+25,Centro Cívico Esgueva,41.65905,-4.71488,CALLE MADRE DE DIOS 23,47011,23,3,"Rondilla, Univ. y norte",21–24,4
+26,Campus Miguel Delibes,41.6616694,-4.7078573,PASEO DE BELÉN 2,47011,23,3,"Rondilla, Univ. y norte",21–24,4
+27,Plaza Ribera de Castilla,41.66581,-4.71812,CALLE CARDENAL TORQUEMADA 63,47010,19,3,"Rondilla, Univ. y norte",17–20,3
+28,Colegio Entre Ríos,41.6638882,-4.7210549,C. del Cardenal Torquemada 52,47010,23,3,"Rondilla, Univ. y norte",21–24,4
+29,Hospital Rondilla,41.65901752303253,-4.725539004324181,C. Rondilla Sta. Teresa24,47010,19,3,"Rondilla, Univ. y norte",17–20,3
+30,"Calle del Portillo de Balboa, 1",41.6607146,-4.7210671,C. Cardenal Cisneros 2,47010,19,3,"Rondilla, Univ. y norte",17–20,3
+31,Av. Santander 16,41.66757,-4.70898,Av. Santander 16,47010,11,3,"Rondilla, Univ. y norte",≤ 12,1
+32,Facultad Ciencias Económicas,41.6578465,-4.7105734,"C/ Reyes Magos, s/n",47011,19,3,"Rondilla, Univ. y norte",17–20,3
+33,Paseo del Cauce,41.6543103,-4.7117588,Pº del Cauce 56,47005,19,3,"Rondilla, Univ. y norte",17–20,3
+34,Plaza de los Vadillos,41.65065,-4.7134,Pº del Cauce 57,47005,27,3,"Rondilla, Univ. y norte",25+,5
+35,Centro Cívico Zona Este,41.64499,-4.7114,Calle La Cigüeña 17,47012,15,4,Pilarica y este,13–16,2
+36,Plaza Mayo,41.6425875,-4.6934712,Calle La Margarita 1,47017,11,4,Pilarica y este,≤ 12,1
+37,Calle de la Golondrina,41.64849451148893,-4.70331289733605,Calle La Golondrina 40,47012,19,4,Pilarica y este,17–20,3
+38,Calle de la Cigüeña,41.6480093,-4.7087843,Calle La Cigüeña 39,47012,11,4,Pilarica y este,≤ 12,1
+39,Calle del Cometa,41.654665,-4.7020881,Calle del Cometa 1,47011,23,4,Pilarica y este,21–24,4
+40,Centro Cívico Pilarica,41.652194,-4.708457,Calle del Puente La Reina 3,47011,11,4,Pilarica y este,≤ 12,1
+41,Av. Segovia,41.6425023,-4.721336,Av. Segovia 33,47013,27,5,Sur y sureste,25+,5
+42,Calle Arca Real,41.629807,-4.727158,Calle Arca Real 58,47013,19,5,Sur y sureste,17–20,3
+43,Paseo Arco de Ladrillo,41.63511,-4.72962,Paseo Arco de Ladrillo 60,47007,19,5,Sur y sureste,17–20,3
+44,Calle de Andalucía,41.644155,-4.717204,Calle Andalucía 1,47013,19,5,Sur y sureste,17–20,3
+45,Plaza Gutiérrez Semprún,41.641661,-4.71653,PLAZA GUTIERREZ SEMPRUN5,47012,19,5,Sur y sureste,17–20,3
+46,Paseo de Juan Carlos I,41.637808,-4.7174639,Paseo Juan Carlos I 24,47013,23,5,Sur y sureste,21–24,4
+47,Calle General Shelly,41.63579930944216,-4.722096,C. General Shelly 19,47013,23,5,Sur y sureste,21–24,4
+48,Calle de Embajadores,41.6325134,-4.7227304,C. Cartagena 14,47013,19,5,Sur y sureste,17–20,3
+49,Ctra. Segovia - UEMC,41.6264,-4.71702,CALLE PADRE JULIO CHEVALIER 4,47012,23,6,Arcas Reales e industrial,21–24,4
+50,Calle de Peñalara,41.61738,-4.71778,Calle Peñalara 6,47008,11,6,Arcas Reales e industrial,≤ 12,1
+51,Calle de Daniel del Olmo González,41.628,-4.73379,C. de Daniel del Olmo González 14,47008,11,6,Arcas Reales e industrial,≤ 12,1
+52,Calle Bronce,41.616119,-4.737315,C. Bronce 3,47008,11,6,Arcas Reales e industrial,≤ 12,1
+53,Calle Plata,41.61745,-4.706254,C. Plata 125,47012,11,6,Arcas Reales e industrial,≤ 12,1
+54,Calle del Aluminio,41.6219461,-4.7104284,C. Alumino esq. C. Galena,47012,11,6,Arcas Reales e industrial,≤ 12,1
+55,Calle Cromo,41.6266,-4.7054,C. Cromo 29,47012,11,6,Arcas Reales e industrial,≤ 12,1
+56,Calle Cobalto,41.623454,-4.6994,C. Cobalto 1,47012,10,6,Arcas Reales e industrial,≤ 12,1
+57,"Paseo Zorrilla, 328",41.6229113,-4.7490006,"Paseo Zorrilla, 328",47008,23,7,Suroeste y P.º Zorrilla,21–24,4
+58,Casa de la India,41.64094,-4.73323,Calle del Puente Colgante9,47007,23,7,Suroeste y P.º Zorrilla,21–24,4
+59,"Paseo Zorrilla, 132",41.6372585,-4.7392665,"Paseo Zorilla,132",47006,19,7,Suroeste y P.º Zorrilla,17–20,3
+60,Espacio Joven Sur Valladolid,41.631392,-4.740289,Paseo Zorrilla 101,47007,19,7,Suroeste y P.º Zorrilla,17–20,3
+61,Polideportivo Ponce de León,41.642797,-4.738324,Calle Tres Amigos 6,47006,23,7,Suroeste y P.º Zorrilla,21–24,4
+62,Calle Vives,41.634054,-4.741316,Calle Vives 7,47006,15,7,Suroeste y P.º Zorrilla,13–16,2
+63,Calle Joaquín María Jalón,41.62829168879721,-4.741152201269994,"Calle Joaquín María Jalón, 12",47008,19,7,Suroeste y P.º Zorrilla,17–20,3
+64,Calle Doctor Moreno,41.6252,-4.740762,CALLE DOCTOR MORENO24,47008,19,7,Suroeste y P.º Zorrilla,17–20,3
+65,Plaza de Toros,41.640228,-4.737603,Paseo Zorrilla 47,47007,22,7,Suroeste y P.º Zorrilla,21–24,4
+66,CDO Covaresa,41.61266,-4.749598,Calle Felipe Sánchez Román 4,47008,21,8,Covaresa y sur,21–24,4
+67,Calle Atenas,41.618343,-4.764318,Calle Atenas 74,47008,15,8,Covaresa y sur,13–16,2
+68,Calle José Velicia,41.61668779669533,-4.7570151029633925,Calle José Velicia 46,47008,15,8,Covaresa y sur,13–16,2
+69,Calle de la Alcaparra,41.6142,-4.7613,Calle Alcaparra 25,47008,15,8,Covaresa y sur,13–16,2
+70,Calle Ignacio Serrano,41.6097882,-4.7548381,CALLE IGNACIO SERRANO33,47008,19,8,Covaresa y sur,17–20,3
+71,Calle Antonio Machado,41.61418,-4.7536405,Calle Antonio Machado 26,47008,19,8,Covaresa y sur,17–20,3
+72,Agencia de Innovación,41.6186813,-4.7479052,Paseo de Zorrilla 191,47008,19,8,Covaresa y sur,17–20,3
+73,Calle de Villafrades de Campos,41.6188043,-4.7556287,Calle de Villafrades de Campos 12,47008,19,8,Covaresa y sur,17–20,3
+74,Calle Ribera del Carrión,41.6176,-4.7439,Calle Ribera del Carrión 6,47008,15,8,Covaresa y sur,13–16,2
+75,Calle Santiago Alba,41.608458,-4.748399,Calle Santiago Alba 3,47008,15,8,Covaresa y sur,13–16,2
+76,Centro Cívico Casa Cuna,41.6307642,-4.7473696,Calle Venezuela 3,47014,23,9,Parquesol,21–24,4
+77,Plaza Marcos Fernández,41.6361457,-4.7598726,Calle Amadeo Arias101,47014,23,9,Parquesol,21–24,4
+78,Calle Prof. Adolfo Miaja de la Muela,41.635579,-4.754965,C. Prof. Adolfo Miaja de la Muela 40,47014,19,9,Parquesol,17–20,3
+79,Calle José Garrote Tebar,41.63465,-4.758734,C. José Garrote Tebar 16,47014,19,9,Parquesol,17–20,3
+80,Calle Federico Landrove Moiño,41.632941,-4.75745,C. Federico Landrove Moiño 4,47014,15,9,Parquesol,13–16,2
+81,Calle Manuel Azaña,41.636593,-4.76722,C. Manuel Azaña 24,47014,19,9,Parquesol,17–20,3
+82,Calle de Hernando de Acuña,41.638141,-4.761866,C HERNANDO DE ACUÑA 44,47014,19,9,Parquesol,17–20,3
+83,Calle de Manuel Silvela,41.63874,-4.75791,C. Manuel Silvela esquina C. Juan de Valla.,47014,19,9,Parquesol,17–20,3
+84,Calle de Mariano de los Cobos,41.638243,-4.74921,C. Mariano de los Cobos 2,47014,19,9,Parquesol,17–20,3
+85,Piscina Municipal Parquesol,41.641103,-4.757171,C. Padre Llanos 1,47014,19,9,Parquesol,17–20,3
+86,Plaza del Milenio,41.6488,-4.7363,Calle Francesco Scrimieri 1,47014,19,10,Oeste y norte,17–20,3
+87,Feria de Valladolid,41.656539,-4.7373551,Av. Ramón Pradera 10,47009,19,10,Oeste y norte,17–20,3
+88,Plaza Juan Pablo II,41.645781,-4.747139,C. Monasterio Sto Domingo de Silos 205,47014,19,10,Oeste y norte,17–20,3
+89,Complejo Deportivo Los Cerros,41.65567,-4.74454,C. Oriental 17,47009,23,10,Oeste y norte,21–24,4
+90,Centro Municipal José Luis Mosquera,41.649744,-4.7416973,C. Pío del Río Hortega 16,47014,19,10,Oeste y norte,17–20,3
+91,Calle Arado,41.6512,-4.74592,Calle Arado 3,47014,19,10,Oeste y norte,17–20,3
+92,Calle de Rigoberto Cortejoso,41.65339521626344,-4.740091982154589,Calle Rigoberto Cortejoso 1,47014,19,10,Oeste y norte,17–20,3
+93,"Calle Joaquín Velasco Martín, 17",41.64525,-4.74052,CALLE JOAQUIN VELASCO MARTIN Nº106,47014,19,10,Oeste y norte,17–20,3
+94,Calle Monasterio de Sto. Domingo de Silos,41.645253,-4.744917,C. Monasterio de Sto. Domingo de Silos 6,47015,19,10,Oeste y norte,17–20,3
+95,Calle de las Mieses,41.65875398392146,-4.740906855194649,Calle de las Mieses22,47009,15,10,Oeste y norte,13–16,2
+96,"Calle Joaquín Velasco Martín, 1",41.652405,-4.736429,Calle de Joaquín Velasco Martín 1,,19,10,Oeste y norte,17–20,3
+97,La Overuela,41.69083,-4.70712,Plaza Alfonso X,47009,11,11,Núcleos periféricos,≤ 12,1
+98,Puente Duero,41.55413,-4.79122,Calle Real 116,47152,11,11,Núcleos periféricos,≤ 12,1
+105,Michelin,41.67525899780841,-4.717117912805389,"Glorieta Bibendum, 1",47005,11,2,Norte y noroeste,≤ 12,1
+106,Santovenia Centro Cívico,41.692504,-4.688387,1005 Santovenia Centro Cívico,,11,11,Núcleos periféricos,≤ 12,1
+107,Santovenia Calle Fuentona,41.688927,-4.688221,1006 Santovenia Calle Fuentona,,11,11,Núcleos periféricos,≤ 12,1
+109,La Cistérniga Cañada Real,41.60993014466856,-4.685200771697484,La Cisterniga Cañada Real 1004,47193,11,11,Núcleos periféricos,≤ 12,1
+110,La Cistérniga San Cristóbal,41.61217471776059,-4.688527282651438,La Cisterniga Rotonda San Cristobal,,11,11,Núcleos periféricos,≤ 12,1
+111,Hospital Río Hortega,41.6307,-4.7127,Hospital Rio Hortega,47012,27,6,Arcas Reales e industrial,25+,5
+112,Barrio Arcas Reales,41.621451,-4.729275,Barrio Arcas Reales,,11,6,Arcas Reales e industrial,≤ 12,1
