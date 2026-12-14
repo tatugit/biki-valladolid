@@ -98,6 +98,6 @@ El detalle está en la [memoria](docs/memoria_BIKI.pdf), apartado 10.9.
 
 ## Autoría y licencia
 
-**Autora:** [nombre y apellidos] · [programa o curso] · diciembre de 2026
+**Autora:** Asun Díaz García · Bootcamp en Analisis de datos Unicorn Academy_Edición 14.0 · diciembre de 2026
 
 **Datos:** API abierta GBFS de BIKI Valladolid (AUVASA), sin información personal de los usuarios, y [Open-Meteo](https://open-meteo.com/) (CC BY 4.0).
