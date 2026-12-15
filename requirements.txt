@@ -1,2 +1,15 @@
+# Tratamiento de datos (script de captura y cuadernos 01 a 07)
 pandas
+numpy
+
+# Descarga de la API GBFS de BIKI y de Open-Meteo
 requests
+
+# Carga en PostgreSQL / Supabase (cuaderno 07)
+psycopg2-binary
+
+# Zona horaria Europe/Madrid con zoneinfo en Windows (en macOS y Linux ya viene en el sistema)
+tzdata
+
+# Para abrir y ejecutar los cuadernos
+jupyter

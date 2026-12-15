@@ -6,13 +6,14 @@
 -- QUÉ HACE ESTE SCRIPT
 --   Crea, en una base de datos PostgreSQL (el proyecto usa Supabase), el esquema
 --   "biki_valladolid" con las cinco tablas del modelo de datos, sus claves primarias,
---   sus claves foráneas y un índice. No contiene datos ni contraseñas.
+--   sus claves foráneas, las restricciones CHECK de los indicadores y un índice. Es la única
+--   definición de las tablas: el notebook de carga no las crea. No contiene datos ni contraseñas.
 --
 -- CÓMO EJECUTARLO
 --   1. Crear un proyecto en Supabase (o disponer de cualquier PostgreSQL).
 --   2. Abrir el SQL Editor, pegar este script completo y pulsar "Run".
---   3. Cargar los datos con los notebooks de Python del proyecto, que leen los CSV ya
---      limpios y los insertan en estas tablas. Las tablas de dimensiones se cargan
+--   3. Después, cargar los datos con el notebook 07_carga_postgresql.ipynb, que lee los
+--      CSV ya limpios y los inserta en estas tablas. Las tablas de dimensiones se cargan
 --      primero y las de hechos después, porque las de hechos dependen de ellas.
 --   El script se puede ejecutar varias veces sin riesgo: si algo ya existe, lo omite
 --   y no borra ni modifica datos.
@@ -41,8 +42,9 @@
 --
 -- CONVENCIONES
 --   - Nombres de tablas y columnas en español, en minúsculas y con guiones bajos.
---   - Las marcas "es_..." y similares son indicadores: 1 = sí, 0 = no.
---   - FIT = bicis mecánicas (convencionales). EFIT = bicis eléctricas.
+--   - Las marcas "es_..." y similares son indicadores: 1 = sí, 0 = no. Una restricción
+--     CHECK impide guardar cualquier otro valor; minuto_captura solo admite 0, 15, 30 o 45.
+--   - FIT = bicis mecánicas. EFIT = bicis eléctricas.
 --   - Las columnas derivadas (indicadores, tramos, variaciones entre capturas) se
 --     calculan en Python durante la limpieza; Power BI solo define medidas sobre ellas.
 -- =====================================================================================
@@ -89,11 +91,11 @@ CREATE TABLE IF NOT EXISTS biki_valladolid.dim_fechas (
     nombre_mes         text      NOT NULL,  -- nombre del mes
     trimestre          smallint  NOT NULL,  -- trimestre del año
     anio               smallint  NOT NULL,  -- año
-    es_fin_semana      smallint  NOT NULL,  -- 1 = sábado o domingo; 0 = no
-    es_festivo         smallint  NOT NULL,  -- 1 = festivo; 0 = no
+    es_fin_semana      smallint  NOT NULL CHECK (es_fin_semana IN (0, 1)),  -- 1 = sábado o domingo; 0 = no
+    es_festivo         smallint  NOT NULL CHECK (es_festivo IN (0, 1)),  -- 1 = festivo; 0 = no
     nombre_festivo     text      NOT NULL,  -- nombre del festivo, si lo es
     tipo_festivo       text      NOT NULL,  -- ámbito del festivo, si lo es
-    es_lectivo         smallint  NOT NULL,  -- 1 = día laborable con clase según el calendario de la UVA; 0 = resto
+    es_lectivo         smallint  NOT NULL CHECK (es_lectivo IN (0, 1)),  -- 1 = día laborable con clase según el calendario de la UVA; 0 = resto
     tipo_dia           text      NOT NULL,  -- clasificación en cinco categorías (laborable lectivo, laborable no
                                             -- lectivo, fin de semana, festivo y festivo en fin de semana)
     PRIMARY KEY (fecha_id)
@@ -111,7 +113,7 @@ COMMENT ON TABLE biki_valladolid.dim_fechas IS
 CREATE TABLE IF NOT EXISTS biki_valladolid.dim_horas (
     hora_id         smallint  NOT NULL,  -- hora del día, de 0 a 23 (hora local)
     hora            text      NOT NULL,  -- la misma hora en formato HH:00
-    franja_horaria  text      NOT NULL,  -- tramo del día: madrugada, mañana temprano, mañana, mediodía, tarde o noche
+    franja_horaria  text      NOT NULL,  -- tramo del día: madrugada, mañana temprana, mañana, mediodía, tarde o noche
     orden_franja    smallint  NOT NULL,  -- orden de las franjas a lo largo del día (sirve para ordenar)
     PRIMARY KEY (hora_id)
 );
@@ -131,7 +133,7 @@ CREATE TABLE IF NOT EXISTS biki_valladolid.fact_disponibilidad (
     fecha_id                           integer   NOT NULL,  -- día (clave foránea a dim_fechas)
     hora_id                            smallint  NOT NULL,  -- hora del día (clave foránea a dim_horas)
     fecha_hora_id                      bigint    NOT NULL,  -- fecha y hora en formato AAAAMMDDHH; une con fact_meteorologia
-    minuto_captura                     smallint  NOT NULL,  -- minuto de la hora en que se hizo la captura
+    minuto_captura                     smallint  NOT NULL CHECK (minuto_captura IN (0, 15, 30, 45)),  -- minuto de la hora en que se hizo la captura
     fecha_hora_captura                 timestamp NOT NULL,  -- fecha y hora local reales de la captura (sin zona horaria)
 
     -- Estado de la estación en esa captura
@@ -143,17 +145,17 @@ CREATE TABLE IF NOT EXISTS biki_valladolid.fact_disponibilidad (
     anclajes_averiados                 smallint  NOT NULL,  -- anclajes averiados
 
     -- Indicadores calculados en Python
-    es_vacia                           smallint  NOT NULL,  -- 1 = no hay ninguna bici de ningún tipo; 0 = no
-    es_llena                           smallint  NOT NULL,  -- 1 = no queda ningún anclaje libre; 0 = no
+    es_vacia                           smallint  NOT NULL CHECK (es_vacia IN (0, 1)),  -- 1 = no hay ninguna bici de ningún tipo; 0 = no
+    es_llena                           smallint  NOT NULL CHECK (es_llena IN (0, 1)),  -- 1 = no queda ningún anclaje libre; 0 = no
     cambio_bicis                       smallint,            -- variación de bicis respecto a la captura anterior de la
                                                             -- misma estación; vacío en la primera captura y en los
                                                             -- intervalos irregulares
     cambio_bicis_fit                   smallint,            -- la misma variación, solo bicis mecánicas
     cambio_bicis_efit                  smallint,            -- la misma variación, solo bicis eléctricas
-    intervalo_irregular                smallint  NOT NULL,  -- 1 = el tiempo desde la captura anterior es anormalmente largo
-    incoherencia_capacidad             smallint  NOT NULL,  -- 1 = las cifras de bicis y anclajes no cuadran con la capacidad declarada
-    incoherencia_tipos                 smallint  NOT NULL,  -- 1 = la suma de bicis por tipo no cuadra con las bicis disponibles
-    sin_electricas_con_convencionales  smallint  NOT NULL,  -- 1 = sin bicis eléctricas pero con alguna mecánica
+    intervalo_irregular                smallint  NOT NULL CHECK (intervalo_irregular IN (0, 1)),  -- 1 = el tiempo desde la captura anterior es anormalmente largo
+    incoherencia_capacidad             smallint  NOT NULL CHECK (incoherencia_capacidad IN (0, 1)),  -- 1 = las cifras de bicis y anclajes no cuadran con la capacidad declarada
+    incoherencia_tipos                 smallint  NOT NULL CHECK (incoherencia_tipos IN (0, 1)),  -- 1 = la suma de bicis por tipo no cuadra con las bicis disponibles
+    sin_electricas_con_convencionales  smallint  NOT NULL CHECK (sin_electricas_con_convencionales IN (0, 1)),  -- 1 = sin bicis eléctricas pero con alguna mecánica
 
     PRIMARY KEY (estacion_id, fecha_id, hora_id, minuto_captura),
     FOREIGN KEY (estacion_id) REFERENCES biki_valladolid.dim_estaciones (estacion_id),

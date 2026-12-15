@@ -6,8 +6,6 @@ BIKI es el servicio de bicicleta pública de Valladolid, con **104 estaciones** 
 - **Datos:** 279.329 lecturas tomadas cada 15 minutos de la API abierta GBFS de BIKI (AUVASA), más la meteorología de Open-Meteo y el calendario de festivos y días lectivos.
 - **Resultado:** un modelo en PostgreSQL y un cuadro de mando de seis hojas en Power BI que responde a cinco preguntas de negocio.
 
-![Hoja 1 del cuadro de mando](docs/capturas/hoja_1_vision_general.png)
-
 ## Flujo de datos
 
 La API de BIKI no guarda histórico, así que se construyó capturando el estado de las estaciones cada 15 minutos con una tarea programada en una lambda de Amazon.
@@ -40,7 +38,7 @@ biki-valladolid/
 ## Requisitos
 
 - **Python 3.9 o superior** (se usó 3.13) y Jupyter.
-- **PostgreSQL**: el proyecto usa Supabase, pero vale cualquiera.
+- **PostgreSQL**: el proyecto usa Supabase.
 - **Power BI Desktop** (Windows). Sin él, el PDF de `docs/` muestra las seis hojas.
 
 ## Cómo reproducirlo
@@ -63,7 +61,7 @@ Los cuadernos buscan los datos en `../data/`, así que hay que abrirlos desde `n
    - `06_modelado_datos`: valida claves, relaciones, nulos e indicadores. Solo lee.
 4. **Crear la base de datos.** Ejecuta `sql/crear_tablas_biki.sql` en Supabase o en cualquier PostgreSQL. Crea el esquema `biki_valladolid` y se puede repetir sin borrar datos.
 5. **Cargar los datos.** En `07_carga_postgresql`, cambia los datos de conexión por los tuyos. La contraseña nunca está en el código: se lee de la variable `SUPABASE_PASSWORD` o se pide por pantalla. Al repetir la carga solo se añaden las filas nuevas.
-6. **Abrir el cuadro de mando.** Abre el `.pbix` de `powerbi/` y, en *Transformar datos → Configuración de origen de datos*, apunta a tu base de datos y pulsa **Actualizar**.
+6. **Abrir el cuadro de mando.** Abre el `.pbix` de `powerbi/` y, en *Transformar datos → Configuración de origen de datos*, apunta a tu base de datos y pulsa **Actualizar**. Para que se vea el mapa de la hoja 5, activa *Archivo → Opciones y configuración → Opciones → Seguridad → Usar elementos visuales de mapa y mapa de relleno* y reinicia Power BI.
 7. **Comprobar las cifras.** Ejecuta `sql/comprobaciones_biki.sql`. Cada consulta dice con qué tarjeta o gráfico debe coincidir.
 
 Con los mismos archivos de `data/raw/` se obtienen las mismas 279.329 lecturas y las mismas cifras de la memoria.
