@@ -8,6 +8,9 @@ requests
 # Carga en PostgreSQL / Supabase (cuaderno 07)
 psycopg2-binary
 
+# Lectura de las credenciales desde el archivo .env (cuaderno 07)
+python-dotenv
+
 # Zona horaria Europe/Madrid con zoneinfo en Windows (en macOS y Linux ya viene en el sistema)
 tzdata
 

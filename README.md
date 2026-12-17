@@ -60,7 +60,7 @@ Los cuadernos buscan los datos en `../data/`, así que hay que abrirlos desde `n
    - `05_fact_meteorologia`: descarga la meteorología (necesita internet).
    - `06_modelado_datos`: valida claves, relaciones, nulos e indicadores. Solo lee.
 4. **Crear la base de datos.** Ejecuta `sql/crear_tablas_biki.sql` en Supabase o en cualquier PostgreSQL. Crea el esquema `biki_valladolid` y se puede repetir sin borrar datos.
-5. **Cargar los datos.** En `07_carga_postgresql`, cambia los datos de conexión por los tuyos. La contraseña nunca está en el código: se lee de la variable `SUPABASE_PASSWORD` o se pide por pantalla. Al repetir la carga solo se añaden las filas nuevas.
+5. **Cargar los datos.** En `07_carga_postgresql`, copia `.env.example` como `.env` en la raíz y rellena tus datos de conexión (`SUPABASE_HOST`, `SUPABASE_USER`, `SUPABASE_PASSWORD`). El archivo `.env` no se sube al repositorio. Si falta alguna variable, el cuaderno la pide por pantalla. Al repetir la carga solo se añaden las filas nuevas.
 6. **Abrir el cuadro de mando.** Abre el `.pbix` de `powerbi/` y, en *Transformar datos → Configuración de origen de datos*, apunta a tu base de datos y pulsa **Actualizar**. Para que se vea el mapa de la hoja 5, activa *Archivo → Opciones y configuración → Opciones → Seguridad → Usar elementos visuales de mapa y mapa de relleno* y reinicia Power BI.
 7. **Comprobar las cifras.** Ejecuta `sql/comprobaciones_biki.sql`. Cada consulta dice con qué tarjeta o gráfico debe coincidir.
 

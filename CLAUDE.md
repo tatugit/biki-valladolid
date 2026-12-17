@@ -36,7 +36,7 @@ Notebooks resolve paths as `Path.cwd().parent`, so they must run with `notebooks
 | `06_modelado_datos` | `data/processed/` | nothing |
 | `07_carga_postgresql` | `data/processed/` | schema `biki_valladolid` |
 
-`01_exploracion_etl` only explores the live API. The password for `07` comes from `SUPABASE_PASSWORD` or a prompt; never write it into the notebook.
+`01_exploracion_etl` only explores the live API. `07` reads `SUPABASE_HOST`, `SUPABASE_USER` and `SUPABASE_PASSWORD` from the environment or a root `.env` (see `.env.example`), or prompts for them; never write them into the notebook.
 
 ## Data rules
 
